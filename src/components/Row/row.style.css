@@ -12,3 +12,15 @@
     justify-content: center;
     align-items: center;
 }
+
+.correct{
+    background-color: lightgreen;
+}
+
+.close{
+    background-color: yellow;
+}
+
+.wrong{
+    background-color: lightgrey;
+}
